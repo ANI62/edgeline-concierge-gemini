@@ -54,7 +54,7 @@
   frame.setAttribute("allow", "clipboard-write");
   frame.setAttribute(
     "sandbox",
-    "allow-forms allow-scripts allow-popups allow-popups-to-escape-sandbox",
+    "allow-forms allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox",
   );
 
   heading.append(title, closeButton);
